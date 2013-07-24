@@ -1,1 +1,0 @@
-This page is going to be deleted
