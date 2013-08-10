@@ -1,1 +1,1 @@
-Welcome to the test wikiz
+Welcome to the test wiki
