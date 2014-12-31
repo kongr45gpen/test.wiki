@@ -1,1 +1,1 @@
-A usual new page
+A usual new page!
